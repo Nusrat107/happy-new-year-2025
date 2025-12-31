@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Happy New Year 💖</title>
+</head>
+<body>
+
+<canvas id="confetti"></canvas>
+
+<div class="container">
+  <h1>🎉 Happy New Year 2026 🎉</h1>
+
+  <div id="typing"></div>
+
+  <div class="photo-card" onclick="openModal()">
+    <img src="image/1740534769431.jpg" alt="Special One">
+    <div class="overlay">Click Me ❤️</div>
+  </div>
+
+  <button onclick="celebrate()">Celebrate 🎊</button>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <span class="close" onclick="closeModal()">×</span>
+  <img src="image/1740534769431.jpg">
+  <p>তুমি থাকলেই আমার কিছুই চাই না 💖</p>
+</div>
+
+<!-- Music -->
+<audio id="music" loop>
+  <source src="image/song.mp4" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+</body>
+</html>
